@@ -1,0 +1,51 @@
+/*selector de clase*/
+
+.minecraft {
+    color: darkgreen;
+}
+
+/*Tamaño de fuente(tamaño de las letras)*/
+h1 {
+    font-size: 45px;
+    color: blue;
+}
+
+/*Tipo de fuente*/
+h2 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/*Google Fonts*/
+img {
+    width: 200px;
+}
+
+/*width es ancho*/
+.imagen-de-mine {
+    width: 400px;
+    border-width: 8px;
+    border-color: blue;
+    border-style: solid;
+}
+.bordes-redondeados {
+    border-radius: 15px;
+}
+
+.casa {
+    width: 800px;
+    border-radius: 50%;
+}
+
+div {
+    background-color: blueviolet;
+}
+
+.contenedor {
+    background-color: mediumslateblue;
+}
+/*usando id elemento unico para la pagina*/
+#titulo-principal {
+    font-size: 45px;
+    color: brown;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
